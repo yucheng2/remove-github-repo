@@ -1,0 +1,42 @@
+{
+  "name": "remove-github-repo",
+  "version": "1.0.0",
+  "description": "A CLI tool to delete GitHub repositories with interactive selection",
+  "main": "dist/index.js",
+  "bin": {
+    "gh-repo-delete": "dist/cli.js",
+    "grd": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "github",
+    "cli",
+    "repository",
+    "delete"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "ink": "^4.4.1",
+    "ink-select-input": "^5.0.0",
+    "keytar": "^7.9.0",
+    "ora": "^7.0.1",
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.3.28",
+    "typescript": "^5.3.0"
+  }
+}
